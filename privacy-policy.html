@@ -5,6 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Privacy Policy — Prompt dot Fun (Umeri Tech)</title>
   <meta name="description" content="Official Privacy Policy, Data Safety disclosures, and Content Disclaimer for Prompt dot Fun Android application by Umeri Tech." />
+  <title>Privacy Policy — Prompt dot Fun</title>
+  <meta name="description" content="Privacy Policy and Disclaimer for the Prompt dot Fun Android application by Umeri Tech." />
   <style>
     :root {
       --bg: #0b0e17;
@@ -17,6 +19,8 @@
       --accent-2: #22d3ee;
       --ok: #10b981;
       --warn: #f59e0b;
+    * {
+      box-sizing: border-box;
     }
     @media (prefers-color-scheme: light) {
       :root {
@@ -31,19 +35,44 @@
         --ok: #059669;
         --warn: #d97706;
       }
+
+    html {
+      scroll-behavior: smooth;
     }
     * { box-sizing: border-box; }
+
     body {
       margin: 0;
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Arial, sans-serif;
       background: var(--bg);
       color: var(--text);
       line-height: 1.65;
+      padding: 0;
+      background-color: #ffffff;
+      color: #222222;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      font-size: 16px;
+      line-height: 1.72;
+      -webkit-font-smoothing: antialiased;
     }
     .wrap {
       max-width: 860px;
+
+    .topbar {
+      border-bottom: 1px solid #e6e8ec;
+      background-color: #ffffff;
+    }
+
+    .topbar-inner {
+      max-width: 760px;
       margin: 0 auto;
       padding: 28px 18px 64px;
+      padding: 16px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
     }
     .hero {
       background: linear-gradient(135deg, #4f46e5 0%, #7c3aed 55%, #0e7490 100%);
@@ -51,6 +80,13 @@
       border-radius: 22px;
       padding: 28px 24px;
       margin-bottom: 24px;
+
+    .brand {
+      font-weight: 700;
+      font-size: 16px;
+      color: #111827;
+      text-decoration: none;
+      letter-spacing: -0.2px;
     }
     .badge {
       display: inline-block;
@@ -59,31 +95,90 @@
       border-radius: 999px;
       padding: 4px 12px;
       font-size: 12px;
+
+    .brand span {
+      font-weight: 400;
+      color: #6b7280;
+      font-size: 14px;
+      margin-left: 6px;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 18px;
+      font-size: 14px;
+    }
+
+    .nav-links a {
+      color: #4b5563;
+      text-decoration: none;
+    }
+
+    .nav-links a:hover {
+      color: #111827;
+      text-decoration: underline;
+    }
+
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 40px 20px 72px;
+    }
+
+    h1 {
+      margin: 0 0 10px;
+      font-size: 32px;
       font-weight: 700;
       letter-spacing: 0.4px;
       text-transform: uppercase;
+      line-height: 1.25;
+      letter-spacing: -0.5px;
+      color: #111827;
     }
     .hero h1 {
       margin: 12px 0 6px;
       font-size: 28px;
       line-height: 1.2;
+
+    .doc-meta {
+      margin: 0 0 28px;
+      padding-bottom: 22px;
+      border-bottom: 1px solid #e6e8ec;
+      font-size: 14px;
+      color: #6b7280;
     }
     .hero p {
       margin: 0;
       color: #e2e8f0;
       font-size: 14.5px;
+
+    .doc-meta div {
+      margin-bottom: 2px;
     }
     .meta-grid {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
       gap: 12px;
       margin-bottom: 22px;
+
+    .toc {
+      background-color: #f9fafb;
+      border: 1px solid #e6e8ec;
+      border-radius: 6px;
+      padding: 16px 20px;
+      margin-bottom: 34px;
+      font-size: 14px;
     }
     .meta-box {
       background: var(--surface);
       border: 1px solid var(--border);
       border-radius: 14px;
       padding: 12px 14px;
+
+    .toc-title {
+      font-weight: 600;
+      color: #111827;
+      margin: 0 0 8px;
       font-size: 13px;
     }
     .meta-box strong {
@@ -100,11 +195,39 @@
       border-radius: 18px;
       padding: 22px 22px;
       margin-bottom: 18px;
+
+    .toc ol {
+      margin: 0;
+      padding-left: 18px;
+      columns: 2;
+      column-gap: 24px;
     }
+
+    .toc li {
+      margin-bottom: 4px;
+      break-inside: avoid;
+    }
+
+    .toc a {
+      color: #374151;
+      text-decoration: none;
+    }
+
+    .toc a:hover {
+      color: #1d4ed8;
+      text-decoration: underline;
+    }
+
     h2 {
       margin: 0 0 10px;
       font-size: 19px;
       color: var(--text);
+      margin: 34px 0 10px;
+      font-size: 20px;
+      font-weight: 600;
+      line-height: 1.35;
+      color: #111827;
+      letter-spacing: -0.2px;
     }
     p { margin: 0 0 12px; color: var(--muted); font-size: 15px; }
     p:last-child { margin-bottom: 0; }
@@ -113,22 +236,67 @@
     strong, b { color: var(--text); }
     a { color: var(--accent-2); text-decoration: none; }
     a:hover { text-decoration: underline; }
+
+    p {
+      margin: 0 0 14px;
+      color: #374151;
+    }
+
+    ul {
+      margin: 6px 0 16px;
+      padding-left: 22px;
+      color: #374151;
+    }
+
+    li {
+      margin-bottom: 6px;
+    }
+
+    strong {
+      color: #111827;
+      font-weight: 600;
+    }
+
+    a {
+      color: #1d4ed8;
+      text-decoration: underline;
+      text-underline-offset: 2px;
+    }
+
+    a:hover {
+      color: #1e40af;
+    }
+
+    .table-wrap {
+      overflow-x: auto;
+      margin: 14px 0 18px;
+    }
+
     table {
       width: 100%;
       border-collapse: collapse;
       margin-top: 10px;
       font-size: 13.5px;
+      font-size: 14px;
     }
+
     th, td {
       border: 1px solid var(--border);
       padding: 10px 12px;
       text-align: left;
       vertical-align: top;
+      padding: 10px 12px;
+      border-bottom: 1px solid #e6e8ec;
     }
+
     th {
       background: var(--surface-2);
       color: var(--text);
       font-weight: 700;
+      font-weight: 600;
+      color: #111827;
+      background-color: #f9fafb;
+      border-top: 1px solid #e6e8ec;
     }
     td { color: var(--muted); }
     .pill-ok {
@@ -140,21 +308,55 @@
       padding: 2px 10px;
       font-size: 12px;
       font-weight: 700;
+
+    td {
+      color: #374151;
     }
     .disclaimer-box {
       border-left: 4px solid var(--warn);
       background: var(--surface-2);
       border-radius: 12px;
+
+    .notice {
+      margin: 16px 0;
       padding: 14px 16px;
       margin-top: 10px;
       font-size: 14px;
       color: var(--muted);
+      background-color: #f9fafb;
+      border-left: 3px solid #374151;
+      font-size: 15px;
+      color: #374151;
     }
+
     footer {
       text-align: center;
       margin-top: 28px;
       color: var(--muted);
       font-size: 13px;
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 24px 20px 44px;
+      border-top: 1px solid #e6e8ec;
+      font-size: 13.5px;
+      color: #6b7280;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    footer a {
+      color: #4b5563;
+    }
+
+    @media (max-width: 600px) {
+      h1 {
+        font-size: 26px;
+      }
+      .toc ol {
+        columns: 1;
+      }
     }
   </style>
 </head>
@@ -184,6 +386,17 @@
         December 24, 2026
       </div>
     </section>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="./privacy-policy.html">Prompt dot Fun <span>by Umeri Tech</span></a>
+      <nav class="nav-links">
+        <a href="#data-collection">Data</a>
+        <a href="#third-party">Services</a>
+        <a href="#disclaimer">Disclaimer</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
 
     <section class="card">
       <h2>1. Overview &amp; Scope</h2>
@@ -191,11 +404,24 @@
       <p>This Privacy Policy explains what limited technical data is processed when you use our mobile application and describes your privacy rights and controls.</p>
       <p><span class="pill-ok">No Account Required</span> &nbsp; <span class="pill-ok">No Ads / No AdMob</span> &nbsp; <span class="pill-ok">No Data Sold</span></p>
     </section>
+  <main>
+    <h1>Privacy Policy</h1>
+    <div class="doc-meta">
+      <div><strong>Effective date:</strong> December 24, 2026</div>
+      <div><strong>Application:</strong> Prompt dot Fun (<code>com.umeritech.prommptdotfun</code>)</div>
+      <div><strong>Developer:</strong> Umeri Tech</div>
+    </div>
 
     <section class="card">
       <h2>2. Information We Do NOT Collect</h2>
       <p>Prompt dot Fun does <strong>not</strong> require user registration, login, or payment. We do <strong>not</strong> collect, sell, or share personally identifiable information (PII) such as your name, physical address, phone number, contacts, precise GPS location, personal photos, or financial information.</p>
     </section>
+    <p>
+      This Privacy Policy explains how <strong>Umeri Tech</strong> handles information in the
+      <strong>Prompt dot Fun</strong> Android application. We built this app as a straightforward
+      prompt template library for creative inspiration and education, without accounts, logins,
+      or personal data harvesting.
+    </p>
 
     <section class="card">
       <h2>3. Data Stored Locally on Your Device</h2>
@@ -205,16 +431,71 @@
       </ul>
       <p>Clearing app storage or uninstalling Prompt dot Fun immediately deletes all locally stored preferences and favorites.</p>
     </section>
+    <div class="toc">
+      <div class="toc-title">Contents</div>
+      <ol>
+        <li><a href="#about">About the App</a></li>
+        <li><a href="#data-collection">Information We Do Not Collect</a></li>
+        <li><a href="#local-storage">Local Device Storage</a></li>
+        <li><a href="#third-party">Third-Party Services (Firebase)</a></li>
+        <li><a href="#reports">Voluntary Prompt Reports</a></li>
+        <li><a href="#external-links">External AI Tools &amp; Links</a></li>
+        <li><a href="#children">Children’s Privacy</a></li>
+        <li><a href="#retention">Security, Retention &amp; Deletion</a></li>
+        <li><a href="#disclaimer">Disclaimer &amp; Content Safety</a></li>
+        <li><a href="#contact">Updates &amp; Contact</a></li>
+      </ol>
+    </div>
 
     <section class="card">
       <h2>4. Third-Party Services &amp; Data Safety Disclosures</h2>
       <p>To deliver live prompt updates, maintain app stability, and support optional push notifications, Prompt dot Fun integrates the following Google Firebase SDKs. All transmissions use HTTPS/TLS encryption.</p>
+    <h2 id="about">1. About the App</h2>
+    <p>
+      Prompt dot Fun provides ready-made AI image and video prompt templates that users can browse,
+      customize, copy, and use on external AI tools of their choice. The app does not run AI image
+      or video generation models on our servers or collect your generated artwork.
+    </p>
 
+    <h2 id="data-collection">2. Information We Do Not Collect</h2>
+    <p>
+      You can use Prompt dot Fun without creating an account or signing in. We do not collect,
+      rent, or sell personally identifiable information such as your name, mailing address,
+      phone number, contacts, precise location, personal photos, or payment details.
+    </p>
+    <p>
+      Prompt dot Fun currently displays <strong>no third-party advertisements</strong> and does not
+      include Google AdMob or third-party ad-tracking SDKs.
+    </p>
+
+    <h2 id="local-storage">3. Local Device Storage</h2>
+    <p>
+      Certain preferences stay strictly on your Android device using standard Android storage
+      (SharedPreferences):
+    </p>
+    <ul>
+      <li><strong>Saved Favorites:</strong> Prompts you bookmark for quick access.</li>
+      <li><strong>App Preferences:</strong> Your theme choice (Dark, Light, or System), onboarding status, and notification switch.</li>
+    </ul>
+    <p>
+      This local data never leaves your device and is deleted automatically if you clear app
+      storage or uninstall the app.
+    </p>
+
+    <h2 id="third-party">4. Third-Party Services (Firebase)</h2>
+    <p>
+      To sync new prompts, monitor crashes, and support optional push alerts, Prompt dot Fun uses
+      Google Firebase services. All network traffic with Firebase is encrypted in transit over HTTPS/TLS.
+    </p>
+
+    <div class="table-wrap">
       <table>
         <thead>
           <tr>
             <th>Service / Feature</th>
             <th>Data Handled</th>
+            <th>Service</th>
+            <th>What Is Processed</th>
             <th>Purpose</th>
             <th>Shared for Ads?</th>
           </tr>
@@ -225,40 +506,74 @@
             <td>Reads public prompt categories, templates, and support links. Stores voluntary prompt safety reports (prompt ID, reason, optional note).</td>
             <td>App functionality &amp; content safety moderation</td>
             <td>No</td>
+            <td>Reads public prompt categories, templates, and official support links; stores voluntary prompt reports submitted by users.</td>
+            <td>App functionality and content moderation</td>
           </tr>
           <tr>
             <td><strong>Firebase Crashlytics</strong></td>
             <td>Anonymized crash logs, stack traces, OS version, and device model diagnostics.</td>
             <td>App stability &amp; bug fixing</td>
             <td>No</td>
+            <td>Anonymized crash logs, stack traces, Android version, and device model diagnostics.</td>
+            <td>Fixing crashes and maintaining app stability</td>
           </tr>
           <tr>
             <td><strong>Firebase Cloud Messaging (FCM)</strong></td>
             <td>Anonymous Firebase Installation ID / push notification token (only used if notifications are enabled).</td>
             <td>Optional new-prompt alerts</td>
             <td>No</td>
+            <td><strong>Firebase Cloud Messaging</strong></td>
+            <td>Anonymous Firebase Installation ID / push token (used only if you grant notification permission).</td>
+            <td>Delivering optional new-prompt notifications</td>
           </tr>
         </tbody>
       </table>
+    </div>
 
       <p style="margin-top: 12px;"><strong>Advertisements:</strong> Prompt dot Fun currently contains <strong>no third-party ads</strong> and does not integrate Google AdMob or any advertising/tracking SDK.</p>
       <p>Review Google’s official documentation here: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google &amp; Firebase Privacy Policy</a>.</p>
     </section>
+    <p>
+      None of the above data is sold or shared for advertising purposes. You can review Google’s
+      practices in the
+      <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google &amp; Firebase Privacy Policy</a>.
+    </p>
 
     <section class="card">
       <h2>5. Voluntary Prompt Safety Reports</h2>
       <p>Every prompt detail page includes an in-app <strong>Report</strong> button. If you submit a report, we receive the prompt identifier, selected safety reason, and any optional comment you write. Reports are used exclusively to investigate and remove inappropriate, inaccurate, or potentially infringing content.</p>
     </section>
+    <h2 id="reports">5. Voluntary Prompt Reports</h2>
+    <p>
+      Every prompt screen includes a <strong>Report</strong> option. If you choose to flag a prompt,
+      the app sends the prompt ID, the reason you selected, and any optional note you type to our
+      Firebase moderation log (or your email client if offline). We use these reports solely to
+      review and remove unsafe, broken, or infringing content.
+    </p>
 
     <section class="card">
       <h2>6. External AI Platforms &amp; Links</h2>
       <p>When you choose to open an external AI platform (such as Google Gemini, Veo, Runway, Midjourney, Sora, Kling, or Flux) or support link, you leave Prompt dot Fun. Any text or media you enter on third-party platforms is governed solely by those providers’ own privacy policies and terms of service.</p>
     </section>
+    <h2 id="external-links">6. External AI Tools &amp; Links</h2>
+    <p>
+      When you tap a button to open an external platform (such as Google Gemini, Veo, Runway,
+      Midjourney, Sora, Kling, or Flux) or a support link, you leave Prompt dot Fun. Any text or
+      files you submit to those third-party services are governed by their own privacy policies
+      and terms of service.
+    </p>
 
     <section class="card">
       <h2>7. Children’s Privacy</h2>
       <p>Prompt dot Fun is intended for a general creative audience aged <strong>13 and older</strong> (or 16+ where required by regional law). We do not knowingly collect personal information from children. If a parent or guardian believes a child has emailed us personal data, please contact us at <a href="mailto:umarhero627@gmail.com">umarhero627@gmail.com</a> for immediate deletion.</p>
     </section>
+    <h2 id="children">7. Children’s Privacy</h2>
+    <p>
+      Prompt dot Fun is intended for a general creative audience aged 13 and older (or 16+ where
+      applicable by local law). We do not knowingly collect personal information from children.
+      If you believe a child has emailed us personal information, please contact us at
+      <a href="mailto:umarhero627@gmail.com">umarhero627@gmail.com</a> and we will delete it promptly.
+    </p>
 
     <section class="card">
       <h2>8. Data Security, Retention &amp; Deletion</h2>
@@ -269,6 +584,13 @@
         <li>To request removal of any voluntary report or email correspondence you sent us, email <a href="mailto:umarhero627@gmail.com">umarhero627@gmail.com</a>.</li>
       </ul>
     </section>
+    <h2 id="retention">8. Security, Retention &amp; Deletion</h2>
+    <ul>
+      <li>All connections between the app and Firebase use HTTPS/TLS encryption.</li>
+      <li>Crashlytics diagnostic logs follow Google Firebase’s standard retention schedule (up to 90 days).</li>
+      <li>Because no account is created, you can erase all local favorites and settings at any time via <strong>Android Settings &rarr; Apps &rarr; Prompt dot Fun &rarr; Storage &rarr; Clear Data</strong>, or by uninstalling the app.</li>
+      <li>To request deletion of a voluntary safety report or support email, write to <a href="mailto:umarhero627@gmail.com">umarhero627@gmail.com</a>.</li>
+    </ul>
 
     <section class="card" id="disclaimer">
       <h2>9. Disclaimer, Trademarks &amp; Content Safety</h2>
@@ -277,6 +599,25 @@
       </div>
       <p style="margin-top: 12px;">We strictly prohibit prompts involving sexually explicit/NSFW content, non-consensual imagery of real people, hate speech, violence, self-harm, illegal activities, or intellectual property infringement. Rights holders or users may report any concern via the in-app Report button or by emailing <a href="mailto:umarhero627@gmail.com">umarhero627@gmail.com</a> for prompt review and takedown.</p>
     </section>
+    <h2 id="disclaimer">9. Disclaimer &amp; Content Safety</h2>
+    <div class="notice">
+      <strong>Non-Affiliation Notice:</strong> Prompt dot Fun is an independent app built by Umeri Tech.
+      It is not affiliated with, endorsed by, sponsored by, or officially connected to Google LLC,
+      Google Gemini, Google Veo, OpenAI (Sora / ChatGPT), Midjourney, Runway, Kling AI, Luma Labs,
+      or Black Forest Labs (Flux). All third-party names and trademarks belong to their respective
+      owners and are referenced strictly to indicate prompt compatibility.
+    </div>
+    <p>
+      We do not knowingly publish prompts involving sexually explicit/NSFW content, non-consensual
+      imagery of real individuals, hate speech, violence, self-harm, illegal activity, or copyright
+      infringement. Users remain responsible for how they edit and apply copied prompts on external
+      AI platforms.
+    </p>
+    <p>
+      If you are a rights holder or user and spot content that should be removed, use the in-app
+      Report button or email <a href="mailto:umarhero627@gmail.com">umarhero627@gmail.com</a> with
+      details for prompt review.
+    </p>
 
     <section class="card">
       <h2>10. Changes to This Policy &amp; Contact</h2>
@@ -284,10 +625,25 @@
       <p><strong>Developer:</strong> Umeri Tech<br />
       <strong>Support &amp; Privacy Email:</strong> <a href="mailto:umarhero627@gmail.com">umarhero627@gmail.com</a></p>
     </section>
+    <h2 id="contact">10. Updates &amp; Contact</h2>
+    <p>
+      If we update this Privacy Policy, we will post the revised version at this URL and inside the
+      app with an updated effective date.
+    </p>
+    <p>
+      <strong>Developer:</strong> Umeri Tech<br />
+      <strong>Email:</strong> <a href="mailto:umarhero627@gmail.com">umarhero627@gmail.com</a>
+    </p>
+  </main>
 
     <footer>
       © 2026 Umeri Tech — Prompt dot Fun. All Rights Reserved.
     </footer>
   </div>
+  <footer>
+    <span>&copy; 2026 Umeri Tech. All rights reserved.</span>
+    <span><a href="mailto:umarhero627@gmail.com">umarhero627@gmail.com</a></span>
+  </footer>
+
 </body>
 </html>
